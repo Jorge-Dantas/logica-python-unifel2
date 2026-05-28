@@ -166,3 +166,100 @@ print()
 # d) O resultado seria 250.00.
 # e) O Python arredondaria para 250.
 
+
+
+
+
+
+
+
+
+
+
+
+# _________________
+
+
+# QUIZ: O Mestre da Sobrecarga e Precisão
+# Pergunta 1: Por que print(0.6 + 0.3 == 0.9) resulta em False no Python?
+
+# a) Devido à imprecisão do float binário
+# (o resultado real é 0.8999_mais_alguma_coisa).
+
+# b) Porque o Python errou a conta.
+
+# c) Porque você esqueceu de usar parênteses.
+
+# d) Porque 0.9 é um número inteiro para o Python.
+
+
+
+
+
+
+
+
+
+
+
+# Pergunta 2: O que acontece se eu rodar print("Cuidado" * 0)?
+# a) Imprime "Cuidado".
+# b) Dá um erro de valor.
+# c) Imprime uma string vazia.
+# d) Imprime o número 0.
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Pergunta 3: Qual o resultado de print("5" == 5)?
+# a) True, porque o valor é o mesmo.
+# b) False, Python é fortemente tipado (String nunca é igual a um Int).
+# c) TypeError.
+# d) 55.
+
+
+
+# nome = "jorge"
+# print("jorge" == nome) # TRUE
+
+
+
+
+
+
+
+
+
+# Pergunta 4: Por que print("abc" * 2.5) gera um erro?
+# a) Porque Strings só podem ser multiplicadas por Floats.
+# b) Porque o Python não aceita números decimais em prints.
+# c) Porque o resultado seria muito grande para a memória.
+# d) Porque a sobrecarga de * p/ Strings exige multiplicador Int (discreto).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Pergunta 5: Analise o código: x = [1, 2] e y = x + [3]. Qual o valor de y?
+# a) [1, 2, 3] (O + em listas = junção/concatenação).
+# b) [1, 2, [3]] pois o [3] foi agregado a uma lista já existente.
+# c) TypeError: essa operação não pode existir em listas.
+# d) [6], pois 3 * 2 = 6, e 6 * 1 = 6 mesmo.
